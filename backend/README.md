@@ -32,6 +32,12 @@ A UNIverse egyetemista közösségi platform szerveroldali alkalmazása. REST AP
 
 Réteges (layered) felépítés: minden kérés a Controller → Service → Repository → Adatbázis útvonalat járja be.
 
+A backend tervezési mintája az **MVC (Model–View–Controller)** szerinti réteges felépítés: a controller fogadja a kérést, a service végzi az üzleti logikát, a repository éri el az adatbázist.
+
+![MVC felépítés a UNIverse backendben](docs/mvc-architektura.png)
+
+Részletesebben, a szolgáltatások kapcsolataival:
+
 ```mermaid
 flowchart LR
     FE["Angular frontend<br/>(localhost:4200 / :80)"] -->|HTTP + JSON| SEC
